@@ -1,0 +1,254 @@
+id,exam,section,question,option_a,option_b,option_c,option_d,correct,difficulty,image_url
+1,CAT,QA,"""A fruit seller has a total of 187 fruits consisting of apples, mangoes and oranges. The number of apples and mangoes are in the ratio 5 : 2. After she sells 75 apples, 26 mangoes and half of the oranges, the ratio of number of unsold apples to number of unsold oranges becomes 3 : 2. The total number of unsold fruits is""",66,65,67,68,A,easy,
+2,CAT,QA,"""If (a+b√n)
+ is the positive square root of (29_12√5)
+, where a
+ and b
+ are integers, and n
+ is a natural number, then the maximum possible value of (a+b+n)
+ is""",22,6,18,4,C,moderate,
+3,CAT,QA,"""In the XY-plane, the area, in sq. units, of the region defined by the inequalities y≥x+4 and _4≤x2+y2+4(x_y)≤0 is""",4π,2π,π,3π,B,hard,
+4,CAT,QA,"""In September, the incomes of Kamal, Amal and Vimal are in the ratio 8 : 6 : 5. They rent a house together, and Kamal pays 15%, Amal pays 12% and Vimal pays 18% of their respective incomes to cover the total house rent in that month. In October, the house rent remains unchanged while their incomes increase by 10%, 12% and 15%, respectively. In October, the percentage of their total income that will be paid as house rent, is nearest to""",14.84,12.75,13.26,15.18,C,,
+5,CAT,QA,"""ABCD is a trapezium in which AB is parallel to CD. The sides AD and BC when extended, intersect at point E. If AB=2 cm,CD=1 cm, and perimeter of ABCD is 6 cm , then the perimeter, in cm , of _AEB is""",10,9,8,7,C,,
+6,CAT,QA,"""Amal and Vimal together can complete a task in 150 days, while Vimal and Sunil together can complete the same task in 100 days. Amal starts working on the task and works for 75 days, then Vimal takes over and works for 135 days. Finally, Sunil takes over and completes the remaining task in 45 days. If Amal had started the task alone and worked on all days, Vimal had worked on every second day, and Sunil had worked on every third day, then the number of days required to complete the task would have been""",138,139,140,141,B,,
+7,CAT,QA,"""Bina incurs 19% loss when she sells a product at Rs. 4860 to Shyam, who in turn sells this product to Hari. If Bina would have sold this product to Shyam at the purchase price of Hari, she would have obtained 17% profit. Then, the profit, in rupees, made by Shyam is""",2158,2160,2175,2190,B,,
+8,CAT,QA,"""The coordinates of the three vertices of a triangle are: (1, 2), (7, 2), and (1, 10). Then the radius of the incircle of the triangle is""",2,3,1,5,A,,
+9,CAT,QA,"If 1068 is divided by 13 , the remainder is",8,9,4,5,B,,
+10,CAT,QA,"""The number of all positive integers up to 500 with non-repeating digits is""",413,298,545,378,D,,
+11,CAT,VARC,"There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit. 
+Sentence: Comprehending a wide range of emotions, Renaissance music nevertheless portrayed all emotions in a balanced and moderate fashion.    
+ Paragraph: A volume of translated Italian madrigals were published in London during the year of 1588. This sudden public interest facilitated a surge of English Madrigal writing as well as a spurt of other secular music writing and publication. ___(1)___. This music boom lasted for thirty years and was as much a golden age of music as British literature was with Shakespeare and Queen Elizabeth I. ___(2)___. The rebirth in both literature and music originated in Italy and migrated to England; the English madrigal became more humorous and lighter in England as compared to Italy. Renaissance music was mostly polyphonic in texture. ___(3)___. Extreme use of and contrasts in dynamics, rhythm, and tone colour do not occur. ___(4)___. The rhythms in Renaissance music tend to have a smooth, soft flow instead of a sharp, well-defined pulse of accents.",2,4,1,3,D,,
+12,CAT,VARC,"The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.
+Cartographers design and create maps to communicate information about phenomena located somewhere on our planet. In the past, cartographers did not worry too much about who was going to read their maps. Although some simple ""usability"" research was done—like comparing whether circle or bar symbols worked best—cartographers knew how to make maps. This has changed now, however, due to all kinds of societal and technological developments. Today, map readers are more demanding—mostly because of the tools they use to read maps. Cartographers, who are also influenced by these trends, are now more interested in seeing if their products are efficient, effective, and appreciated.",New technological developments have prompted cartographers to experiment with their maps by applying these new innovations.,Modern mapmakers evaluate a map's effectiveness efficiency and satisfaction of the user through a series of experiments.,"Today, cartographers also need to look into the usability of maps because of the new technological developments.",Maps are being used for a variety of reasons and therefore map readers have become more demanding.,C,,
+13,CAT,VARC,"The passage below is accompanied by four questions. Based on the passage, choose the best answer for each question.
+
+The job of a peer reviewer is thankless. Collectively, academics spend around 70 million hours every year evaluating each other's manuscripts on the behalf of scholarly journals — and they usually receive no monetary compensation and little if any recognition for their effort. Some do it as a way to keep abreast with developments in their field; some simply see it as a duty to the discipline. Either way, academic publishing would likely crumble without them.
+
+In recent years, some scientists have begun posting their reviews online, mainly to claim credit for their work. Sites like Publons allow researchers to either share entire referee reports or simply list the journals for whom they've carried out a review….
+The rise of Publons suggests that academics are increasingly placing value on the work of peer review and asking others, such as grant funders, to do the same. While that's vital in the publish-or-perish culture of academia, there's also immense value in the data underlying peer review. Sharing peer review data could help journals stamp out fraud, inefficiency, and systemic bias in academic publishing.….
+
+Peer review data could also help root out bias. Last year, a study based on peer review data for nearly 24,000 submissions to the biomedical journal eLife found that women and non-Westerners were vastly underrepresented among peer reviewers. Only around one in every five reviewers was female, and less than two percent of reviewers were based in developing countries…. Openly publishing peer review data could perhaps also help journals address another problem in academic publishing: fraudulent peer reviews. For instance, a minority of authors have been known to use phony email addresses to pose as an outside expert and review their own manuscripts.…
+
+Opponents of open peer review commonly argue that confidentiality is vital to the integrity of the review process; referees may be less critical of manuscripts if their reports are published, especially if they are revealing their identities by signing them. Some also hold concerns that open reviewing may deter referees from agreeing to judge manuscripts in the first place, or that they'll take longer to do so out of fear of scrutiny….
+
+Even when the content of reviews and the identity of reviewers can't be shared publicly, perhaps journals could share the data with outside researchers for study. Or they could release other figures that wouldn't compromise the anonymity of reviews but that might answer important questions about how long the reviewing process takes, how many researchers editors have to reach out to on average to find one who will carry out the work, and the geographic distribution of peer reviewers.
+
+Of course, opening up data underlying the reviewing process will not fix peer review entirely, and there may be instances in which there are valid reasons to keep the content of peer reviews hidden and the identity of the referees confidential. But the norm should shift from opacity in all cases to opacity only when necessary.
+Based on the passage we can infer that the author would most probably support",publicising peer review data rather than the publication of actual reviews.,preserving the anonymity of reviewers to protect them from criticism.,more careful screening to ensure the recruitment of content-familiar peer reviewers.,greater transparency across the peer review process in academic publishing.,D,,
+14,CAT,VARC,"""The passage below is accompanied by four questions. Based on the passage, choose the best answer for each question.
+
+The job of a peer reviewer is thankless. Collectively, academics spend around 70 million hours every year evaluating each other's manuscripts on the behalf of scholarly journals — and they usually receive no monetary compensation and little if any recognition for their effort. Some do it as a way to keep abreast with developments in their field; some simply see it as a duty to the discipline. Either way, academic publishing would likely crumble without them.
+
+In recent years, some scientists have begun posting their reviews online, mainly to claim credit for their work. Sites like Publons allow researchers to either share entire referee reports or simply list the journals for whom they've carried out a review….
+The rise of Publons suggests that academics are increasingly placing value on the work of peer review and asking others, such as grant funders, to do the same. While that's vital in the publish-or-perish culture of academia, there's also immense value in the data underlying peer review. Sharing peer review data could help journals stamp out fraud, inefficiency, and systemic bias in academic publishing.….
+
+Peer review data could also help root out bias. Last year, a study based on peer review data for nearly 24,000 submissions to the biomedical journal eLife found that women and non-Westerners were vastly underrepresented among peer reviewers. Only around one in every five reviewers was female, and less than two percent of reviewers were based in developing countries…. Openly publishing peer review data could perhaps also help journals address another problem in academic publishing: fraudulent peer reviews. For instance, a minority of authors have been known to use phony email addresses to pose as an outside expert and review their own manuscripts.…
+
+Opponents of open peer review commonly argue that confidentiality is vital to the integrity of the review process; referees may be less critical of manuscripts if their reports are published, especially if they are revealing their identities by signing them. Some also hold concerns that open reviewing may deter referees from agreeing to judge manuscripts in the first place, or that they'll take longer to do so out of fear of scrutiny….
+
+Even when the content of reviews and the identity of reviewers can't be shared publicly, perhaps journals could share the data with outside researchers for study. Or they could release other figures that wouldn't compromise the anonymity of reviews but that might answer important questions about how long the reviewing process takes, how many researchers editors have to reach out to on average to find one who will carry out the work, and the geographic distribution of peer reviewers.
+
+Of course, opening up data underlying the reviewing process will not fix peer review entirely, and there may be instances in which there are valid reasons to keep the content of peer reviews hidden and the identity of the referees confidential. But the norm should shift from opacity in all cases to opacity only when necessary.
+According to the passage, which of the following is the only reason NOT given in favour of making peer review data public?""",It can tackle the problem of selecting appropriately qualified reviewers for academic writing.,It would highlight the gender and race biases currently existing in the selection of reviewers.,It will deal with peer review fraud such as authors publishing bogus reviews of their work.,It could address various inefficiencies and fraudulent practices that continue in academic publishing process.,A,,
+15,CAT,VARC,"""The passage below is accompanied by four questions. Based on the passage, choose the best answer for each question.
+
+The job of a peer reviewer is thankless. Collectively, academics spend around 70 million hours every year evaluating each other's manuscripts on the behalf of scholarly journals — and they usually receive no monetary compensation and little if any recognition for their effort. Some do it as a way to keep abreast with developments in their field; some simply see it as a duty to the discipline. Either way, academic publishing would likely crumble without them.
+
+In recent years, some scientists have begun posting their reviews online, mainly to claim credit for their work. Sites like Publons allow researchers to either share entire referee reports or simply list the journals for whom they've carried out a review….
+The rise of Publons suggests that academics are increasingly placing value on the work of peer review and asking others, such as grant funders, to do the same. While that's vital in the publish-or-perish culture of academia, there's also immense value in the data underlying peer review. Sharing peer review data could help journals stamp out fraud, inefficiency, and systemic bias in academic publishing.….
+
+Peer review data could also help root out bias. Last year, a study based on peer review data for nearly 24,000 submissions to the biomedical journal eLife found that women and non-Westerners were vastly underrepresented among peer reviewers. Only around one in every five reviewers was female, and less than two percent of reviewers were based in developing countries…. Openly publishing peer review data could perhaps also help journals address another problem in academic publishing: fraudulent peer reviews. For instance, a minority of authors have been known to use phony email addresses to pose as an outside expert and review their own manuscripts.…
+
+Opponents of open peer review commonly argue that confidentiality is vital to the integrity of the review process; referees may be less critical of manuscripts if their reports are published, especially if they are revealing their identities by signing them. Some also hold concerns that open reviewing may deter referees from agreeing to judge manuscripts in the first place, or that they'll take longer to do so out of fear of scrutiny….
+
+Even when the content of reviews and the identity of reviewers can't be shared publicly, perhaps journals could share the data with outside researchers for study. Or they could release other figures that wouldn't compromise the anonymity of reviews but that might answer important questions about how long the reviewing process takes, how many researchers editors have to reach out to on average to find one who will carry out the work, and the geographic distribution of peer reviewers.
+
+Of course, opening up data underlying the reviewing process will not fix peer review entirely, and there may be instances in which there are valid reasons to keep the content of peer reviews hidden and the identity of the referees confidential. But the norm should shift from opacity in all cases to opacity only when necessary.
+According to the passage, some are opposed to making peer reviews public for all the following reasons EXCEPT that it""",delays the manuscript evaluation process as reviewers would take longer to write their reviews.,"makes reviewers reluctant to review manuscripts, especially if these are critical of the submitted work.",leaves the reviewers unexposed to unwarranted and unjustified criticism or comments from others.,"deters reviewers from producing honest, if critical, reviews that are vital to the sound publishing process.",C,,
+16,CAT,VARC,"""The passage below is accompanied by four questions. Based on the passage, choose the best answer for each question.
+
+The job of a peer reviewer is thankless. Collectively, academics spend around 70 million hours every year evaluating each other's manuscripts on the behalf of scholarly journals — and they usually receive no monetary compensation and little if any recognition for their effort. Some do it as a way to keep abreast with developments in their field; some simply see it as a duty to the discipline. Either way, academic publishing would likely crumble without them.
+
+In recent years, some scientists have begun posting their reviews online, mainly to claim credit for their work. Sites like Publons allow researchers to either share entire referee reports or simply list the journals for whom they've carried out a review….
+The rise of Publons suggests that academics are increasingly placing value on the work of peer review and asking others, such as grant funders, to do the same. While that's vital in the publish-or-perish culture of academia, there's also immense value in the data underlying peer review. Sharing peer review data could help journals stamp out fraud, inefficiency, and systemic bias in academic publishing.….
+
+Peer review data could also help root out bias. Last year, a study based on peer review data for nearly 24,000 submissions to the biomedical journal eLife found that women and non-Westerners were vastly underrepresented among peer reviewers. Only around one in every five reviewers was female, and less than two percent of reviewers were based in developing countries…. Openly publishing peer review data could perhaps also help journals address another problem in academic publishing: fraudulent peer reviews. For instance, a minority of authors have been known to use phony email addresses to pose as an outside expert and review their own manuscripts.…
+
+Opponents of open peer review commonly argue that confidentiality is vital to the integrity of the review process; referees may be less critical of manuscripts if their reports are published, especially if they are revealing their identities by signing them. Some also hold concerns that open reviewing may deter referees from agreeing to judge manuscripts in the first place, or that they'll take longer to do so out of fear of scrutiny….
+
+Even when the content of reviews and the identity of reviewers can't be shared publicly, perhaps journals could share the data with outside researchers for study. Or they could release other figures that wouldn't compromise the anonymity of reviews but that might answer important questions about how long the reviewing process takes, how many researchers editors have to reach out to on average to find one who will carry out the work, and the geographic distribution of peer reviewers.
+
+Of course, opening up data underlying the reviewing process will not fix peer review entirely, and there may be instances in which there are valid reasons to keep the content of peer reviews hidden and the identity of the referees confidential. But the norm should shift from opacity in all cases to opacity only when necessary.
+All of the following are listed as reasons why academics choose to review other scholars' work EXCEPT:""",It is seen as a form of service to the academic community.,It helps them keep current with cutting-edge ideas in their academic disciplines.,It is seen as an opportunity to expand their influence in the academic community.,Some use this as an opportunity to publicise their own review work.,C,,
+17,CAT,VARC,"The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.
+
+Humans have managed to tweak the underlying biology of various plants and animals to produce high-tech crops and microbes. But regulating these entities is complicated, as the framework of policies and procedures are outdated and not flexible enough to adapt to emerging technology. The question is whether regulation will ever be able to keep up with human innovation, to regulate living things, which are apt to be unpredictable and unique; to capture all the potential risks when new biological entities are introduced, or when they pass on variations of their genes?","A new framework of rules and procedures for regulating the most recent research emerging from biotechnology is urgently needed, to keep up with this rapidly changing discipline.","Current regulation of biotechnology is outdated, but it is debatable if we can create a framework, imaginative and flexible, to cover all contingencies in this fast-changing area.",The problem with formulating regulation for innovation in the scientific arena it that it is impossible to imagine the outcomes or risks related to the outcomes of all the research.,"The mercurial nature of biological entities calls for scientists to shape the regulations governing emerging technology, with regular calibration to handle variations in the field.",B,,
+18,CAT,VARC,"There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.
+
+Sentence: Many have had to leave their homes behind, with more than 1.3 million people being displaced due to the drought.
+
+Passage: Somalia has been dealing with an enormous humanitarian catastrophe, driven by the longest and most severe drought the country has experienced in at least 40 years. ___(1)___. Five consecutive rainy seasons have failed, causing more than 8 million people - almost half of the country's population – to experience acute food insecurity. ___(2)___. More than 43,000 people are believed to have lost their lives, with half of the lives lost likely being children under five. The damage the drought has caused is far-reaching. ___(3)___. Farmers have lost all their agricultural income, while pastoralists have lost more than 3 million livestock, impoverishing entire communities, and leaving them on the brink of famine. ___(4)___. Some, like the pastoralists, may never be able to go back as their livelihoods have been irreversibly wiped out.",4,3,1,2,A,,
+19,CAT,VARC,"The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.
+
+1. Algorithms hosted on the internet are accessed by many, so biases in AI models have resulted in much larger impact, adversely affecting far larger groups of people.
+2. Though ""algorithmic bias"" is the popular term, the foundation of such bias is not in algorithms, but in the data; algorithms are not biased, data is, as algorithms merely reflect persistent patterns that are present in the training data.
+3. Despite their widespread impact, it is relatively easier to fix AI biases than human-generated biases, as it is simpler to identify the former than to try to make people unlearn behaviors learnt over generations.
+4. The impact of biased decisions made by humans is localised and geographically confined, but with the advent of AI, the impact of such decisions is spread over a much wider scale.
+The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.
+
+1. Algorithms hosted on the internet are accessed by many, so biases in AI models have resulted in much larger impact, adversely affecting far larger groups of people.
+2. Though ""algorithmic bias"" is the popular term, the foundation of such bias is not in algorithms, but in the data; algorithms are not biased, data is, as algorithms merely reflect persistent patterns that are present in the training data.
+3. Despite their widespread impact, it is relatively easier to fix AI biases than human-generated biases, as it is simpler to identify the former than to try to make people unlearn behaviors learnt over generations.
+4. The impact of biased decisions made by humans is localised and geographically confined, but with the advent of AI, the impact of such decisions is spread over a much wider scale.
+The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.
+
+1. Algorithms hosted on the internet are accessed by many, so biases in AI models have resulted in much larger impact, adversely affecting far larger groups of people.
+2. Though ""algorithmic bias"" is the popular term, the foundation of such bias is not in algorithms, but in the data; algorithms are not biased, data is, as algorithms merely reflect persistent patterns that are present in the training data.
+3. Despite their widespread impact, it is relatively easier to fix AI biases than human-generated biases, as it is simpler to identify the former than to try to make people unlearn behaviors learnt over generations.
+4. The impact of biased decisions made by humans is localised and geographically confined, but with the advent of AI, the impact of such decisions is spread over a much wider scale.
+The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.
+
+1. Algorithms hosted on the internet are accessed by many, so biases in AI models have resulted in much larger impact, adversely affecting far larger groups of people.
+2. Though ""algorithmic bias"" is the popular term, the foundation of such bias is not in algorithms, but in the data; algorithms are not biased, data is, as algorithms merely reflect persistent patterns that are present in the training data.
+3. Despite their widespread impact, it is relatively easier to fix AI biases than human-generated biases, as it is simpler to identify the former than to try to make people unlearn behaviors learnt over generations.
+4. The impact of biased decisions made by humans is localised and geographically confined, but with the advent of AI, the impact of such decisions is spread over a much wider scale.
+The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.
+
+1. Algorithms hosted on the internet are accessed by many, so biases in AI models have resulted in much larger impact, adversely affecting far larger groups of people.
+2. Though ""algorithmic bias"" is the popular term, the foundation of such bias is not in algorithms, but in the data; algorithms are not biased, data is, as algorithms merely reflect persistent patterns that are present in the training data.
+3. Despite their widespread impact, it is relatively easier to fix AI biases than human-generated biases, as it is simpler to identify the former than to try to make people unlearn behaviors learnt over generations.
+4. The impact of biased decisions made by humans is localised and geographically confined, but with the advent of AI, the impact of such decisions is spread over a much wider scale.
+The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.
+
+1. Algorithms hosted on the internet are accessed by many, so biases in AI models have resulted in much larger impact, adversely affecting far larger groups of people.
+2. Though ""algorithmic bias"" is the popular term, the foundation of such bias is not in algorithms, but in the data; algorithms are not biased, data is, as algorithms merely reflect persistent patterns that are present in the training data.
+3. Despite their widespread impact, it is relatively easier to fix AI biases than human-generated biases, as it is simpler to identify the former than to try to make people unlearn behaviors learnt over generations.
+4. The impact of biased decisions made by humans is localised and geographically confined, but with the advent of AI, the impact of such decisions is spread over a much wider scale.
+The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.
+
+1. Algorithms hosted on the internet are accessed by many, so biases in AI models have resulted in much larger impact, adversely affecting far larger groups of people.
+2. Though ""algorithmic bias"" is the popular term, the foundation of such bias is not in algorithms, but in the data; algorithms are not biased, data is, as algorithms merely reflect persistent patterns that are present in the training data.
+3. Despite their widespread impact, it is relatively easier to fix AI biases than human-generated biases, as it is simpler to identify the former than to try to make people unlearn behaviors learnt over generations.
+4. The impact of biased decisions made by humans is localised and geographically confined, but with the advent of AI, the impact of such decisions is spread over a much wider scale.
+The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.
+
+1. Algorithms hosted on the internet are accessed by many, so biases in AI models have resulted in much larger impact, adversely affecting far larger groups of people.
+2. Though ""algorithmic bias"" is the popular term, the foundation of such bias is not in algorithms, but in the data; algorithms are not biased, data is, as algorithms merely reflect persistent patterns that are present in the training data.
+3. Despite their widespread impact, it is relatively easier to fix AI biases than human-generated biases, as it is simpler to identify the former than to try to make people unlearn behaviors learnt over generations.
+4. The impact of biased decisions made by humans is localised and geographically confined, but with the advent of AI, the impact of such decisions is spread over a much wider scale.
+The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.
+
+1. Algorithms hosted on the internet are accessed by many, so biases in AI models have resulted in much larger impact, adversely affecting far larger groups of people.
+2. Though ""algorithmic bias"" is the popular term, the foundation of such bias is not in algorithms, but in the data; algorithms are not biased, data is, as algorithms merely reflect persistent patterns that are present in the training data.
+3. Despite their widespread impact, it is relatively easier to fix AI biases than human-generated biases, as it is simpler to identify the former than to try to make people unlearn behaviors learnt over generations.
+4. The impact of biased decisions made by humans is localised and geographically confined, but with the advent of AI, the impact of such decisions is spread over a much wider scale.
+",4132,4123,4213,4321,B,,
+20,CAT,VARC,"The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.
+Manipulating information was a feature of history long before modern journalism established rules of integrity. A record dates back to ancient Rome, when Antony met Cleopatra and his political enemy Octavian launched a smear campaign against him with ""short, sharp slogans written upon coins."" The perpetrator became the first Roman Emperor and ""fake news had allowed Octavian to hack the republican system once and for all"". But the 21st century has seen the weaponization of information on an unprecedented scale. Powerful new technology makes the fabrication of content simple, and social networks amplify falsehoods peddled by States, populist politicians, and dishonest corporate entities. The platforms have become fertile ground for computational propaganda, 'trolling' and 'troll armies'.","Disinformation, which is mediated by technology today, is not new and has existed since ancient times.","People need to become critical of what they read, since historically, weaponization of information has led to corruption.","Use of misinformation for attaining power, a practice that is as old as the Octavian era, is currently fueled by technology.","Octavian used fake news to manipulate people and attain power and influence, just as people do today.",C,,
+21,CAT,DILR,"Six web surfers M, N, O, P, X, and Y each had 30 stars which they distributed among four bloggers A, B, C, and D. The number of stars received by A and B from the six web surfers is shown in the figure below.
+The following additional facts are known regarding the number of stars received by the bloggers from the surfers.
+
+1. The numbers of stars received by the bloggers from the surfers were all multiples of 5 (including 0).
+2. The total numbers of stars received by the bloggers were the same.
+3. Each blogger received a different number of stars from M.
+4. Two surfers gave all their stars to a single blogger.
+5. D received more stars than C from Y.
+What was the total number of stars received by D?",44,45,46,47,B,,/images/cat/lr1.jpg
+22,CAT,DILR,"Six web surfers M, N, O, P, X, and Y each had 30 stars which they distributed among four bloggers A, B, C, and D. The number of stars received by A and B from the six web surfers is shown in the figure below.
+The following additional facts are known regarding the number of stars received by the bloggers from the surfers.
+
+1. The numbers of stars received by the bloggers from the surfers were all multiples of 5 (including 0).
+2. The total numbers of stars received by the bloggers were the same.
+3. Each blogger received a different number of stars from M.
+4. Two surfers gave all their stars to a single blogger.
+5. D received more stars than C from Y.
+What was the number of stars received by D from Y?",5,cannot be determined,0,10,A,,/images/cat/lr1.jpg
+23,CAT,DILR,"Six web surfers M, N, O, P, X, and Y each had 30 stars which they distributed among four bloggers A, B, C, and D. The number of stars received by A and B from the six web surfers is shown in the figure below.
+The following additional facts are known regarding the number of stars received by the bloggers from the surfers.
+
+1. The numbers of stars received by the bloggers from the surfers were all multiples of 5 (including 0).
+2. The total numbers of stars received by the bloggers were the same.
+3. Each blogger received a different number of stars from M.
+4. Two surfers gave all their stars to a single blogger.
+5. D received more stars than C from Y.
+How many surfers distributed their stars among exactly 2 bloggers?
+",1,2,3,4,B,,/images/cat/lr1.jpg
+24,CAT,DILR,"Six web surfers M, N, O, P, X, and Y each had 30 stars which they distributed among four bloggers A, B, C, and D. The number of stars received by A and B from the six web surfers is shown in the figure below.
+The following additional facts are known regarding the number of stars received by the bloggers from the surfers.
+
+1. The numbers of stars received by the bloggers from the surfers were all multiples of 5 (including 0).
+2. The total numbers of stars received by the bloggers were the same.
+3. Each blogger received a different number of stars from M.
+4. Two surfers gave all their stars to a single blogger.
+5. D received more stars than C from Y.
+Which of the following can be determined with certainty?
+
+1)The number of stars received by C from M
+2) The number of stars received by D from O
+",Neither I nor II,Only I,Only II,Both I and II,B,,/images/cat/lr1.jpg
+25,CAT,DILR,"The game of QUIET is played between two teams. Six teams, numbered 1, 2, 3, 4, 5, and 6, play in a QUIET tournament. These teams are divided equally into two groups. In the tournament, each team plays every other team in the same group only once, and each team in the other group exactly twice. The tournament has several rounds, each of which consists of a few games. Every team plays exactly one game in each round.
+
+The following additional facts are known about the schedule of games in the tournament.
+1. Each team played against a team from the other group in Round 8.
+2. In Round 4 and Round 7, the match-ups, that is the pair of teams playing against each other, were identical. In Round 5 and Round 8, the match-ups were identical.
+3. Team 4 played Team 6 in both Round 1 and Round 2.
+4. Team 1 played Team 5 ONLY once and that was in Round 2.
+5. Team 3 played Team 4 in Round 3. Team 1 played Team 6 in Round 6.
+6. In Round 8, Team 3 played Team 6, while Team 2 played Team 5.
+How many rounds were there in the tournament?",6,7,8,9,C,,
+26,CAT,DILR,"The game of QUIET is played between two teams. Six teams, numbered 1, 2, 3, 4, 5, and 6, play in a QUIET tournament. These teams are divided equally into two groups. In the tournament, each team plays every other team in the same group only once, and each team in the other group exactly twice. The tournament has several rounds, each of which consists of a few games. Every team plays exactly one game in each round.
+
+The following additional facts are known about the schedule of games in the tournament.
+1. Each team played against a team from the other group in Round 8.
+2. In Round 4 and Round 7, the match-ups, that is the pair of teams playing against each other, were identical. In Round 5 and Round 8, the match-ups were identical.
+3. Team 4 played Team 6 in both Round 1 and Round 2.
+4. Team 1 played Team 5 ONLY once and that was in Round 2.
+5. Team 3 played Team 4 in Round 3. Team 1 played Team 6 in Round 6.
+6. In Round 8, Team 3 played Team 6, while Team 2 played Team 5.
+What is the number of the team that played Team 1 in Round 5?",3,4,5,6,B,,
+27,CAT,DILR,"The game of QUIET is played between two teams. Six teams, numbered 1, 2, 3, 4, 5, and 6, play in a QUIET tournament. These teams are divided equally into two groups. In the tournament, each team plays every other team in the same group only once, and each team in the other group exactly twice. The tournament has several rounds, each of which consists of a few games. Every team plays exactly one game in each round.
+
+The following additional facts are known about the schedule of games in the tournament.
+1. Each team played against a team from the other group in Round 8.
+2. In Round 4 and Round 7, the match-ups, that is the pair of teams playing against each other, were identical. In Round 5 and Round 8, the match-ups were identical.
+3. Team 4 played Team 6 in both Round 1 and Round 2.
+4. Team 1 played Team 5 ONLY once and that was in Round 2.
+5. Team 3 played Team 4 in Round 3. Team 1 played Team 6 in Round 6.
+6. In Round 8, Team 3 played Team 6, while Team 2 played Team 5.
+Which team among the teams numbered 2, 3, 4, and 5 was not part of the same group?",5,2,4,3,A,,
+28,CAT,DILR,"The game of QUIET is played between two teams. Six teams, numbered 1, 2, 3, 4, 5, and 6, play in a QUIET tournament. These teams are divided equally into two groups. In the tournament, each team plays every other team in the same group only once, and each team in the other group exactly twice. The tournament has several rounds, each of which consists of a few games. Every team plays exactly one game in each round.
+
+The following additional facts are known about the schedule of games in the tournament.
+1. Each team played against a team from the other group in Round 8.
+2. In Round 4 and Round 7, the match-ups, that is the pair of teams playing against each other, were identical. In Round 5 and Round 8, the match-ups were identical.
+3. Team 4 played Team 6 in both Round 1 and Round 2.
+4. Team 1 played Team 5 ONLY once and that was in Round 2.
+5. Team 3 played Team 4 in Round 3. Team 1 played Team 6 in Round 6.
+6. In Round 8, Team 3 played Team 6, while Team 2 played Team 5.
+What is the number of the team that played Team 1 in Round 7?
+",3,4,5,2,A,,
+29,CAT,DILR,"The game of QUIET is played between two teams. Six teams, numbered 1, 2, 3, 4, 5, and 6, play in a QUIET tournament. These teams are divided equally into two groups. In the tournament, each team plays every other team in the same group only once, and each team in the other group exactly twice. The tournament has several rounds, each of which consists of a few games. Every team plays exactly one game in each round.
+
+The following additional facts are known about the schedule of games in the tournament.
+1. Each team played against a team from the other group in Round 8.
+2. In Round 4 and Round 7, the match-ups, that is the pair of teams playing against each other, were identical. In Round 5 and Round 8, the match-ups were identical.
+3. Team 4 played Team 6 in both Round 1 and Round 2.
+4. Team 1 played Team 5 ONLY once and that was in Round 2.
+5. Team 3 played Team 4 in Round 3. Team 1 played Team 6 in Round 6.
+6. In Round 8, Team 3 played Team 6, while Team 2 played Team 5.
+What is the number of the team that played Team 6 in Round 3?
+",4,5,6,7,B,,
+30,CAT,DILR,"The game of QUIET is played between two teams. Six teams, numbered 1, 2, 3, 4, 5, and 6, play in a QUIET tournament. These teams are divided equally into two groups. In the tournament, each team plays every other team in the same group only once, and each team in the other group exactly twice. The tournament has several rounds, each of which consists of a few games. Every team plays exactly one game in each round.
+
+The following additional facts are known about the schedule of games in the tournament.
+1. Each team played against a team from the other group in Round 8.
+2. In Round 4 and Round 7, the match-ups, that is the pair of teams playing against each other, were identical. In Round 5 and Round 8, the match-ups were identical.
+3. Team 4 played Team 6 in both Round 1 and Round 2.
+4. Team 1 played Team 5 ONLY once and that was in Round 2.
+5. Team 3 played Team 4 in Round 3. Team 1 played Team 6 in Round 6.
+6. In Round 8, Team 3 played Team 6, while Team 2 played Team 5.
+In which round did Team 5 play Team 6?
+",Round 2,Round 3,Round 6,Round 7,B,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,

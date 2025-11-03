@@ -1,0 +1,7 @@
+id,exam,section,question,option_a,option_b,option_c,option_d,correct,difficulty
+1,GMAT,Verbal,Which is grammatically correct?,I has a book,I have a book,I having a book,I am have book,B,easy
+2,GMAT,Quant,What is the median of 1, 3, 9?,3,4,5,6,A,easy
+3,GMAT,Quant,Simplify: (x^3)*(x^2)=?,x^5,x^6,x^3,2x^5,A,moderate
+4,GMAT,Verbal,Find the synonym of 'candid'.,guarded,frank,shy,deceitful,B,moderate
+5,GMAT,IR,Which chart best shows parts of a whole?,bar,line,scatter,pie,D,hard
+6,GMAT,Quant,If P(A)=0.4 and P(B)=0.5 independent, P(A∩B)=?,0.1,0.2,0.4,0.9,B,hard
